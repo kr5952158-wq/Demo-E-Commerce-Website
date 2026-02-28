@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>myshop — Demo E-commerce</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#">Trendora
+        <header>
+  <div class="logo">
+    <img src="images/ChatGPT Image Feb 28, 2026, 04_20_09 PM.png" alt="Trendora Logo">
+  </div>
+</header>
+      </a>
+      <nav class="main-nav">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cart-btn">
+        <button id="open-cart" aria-label="Open cart">
+          🛒 <span id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Colorful, Simple & Fast Web Shop</h1>
+          <p>Beautiful demo store — responsive layout, cart, and localStorage persistence.</p>
+          <a class="btn" href="#products">Shop Now</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <!-- simple decorative card -->
+          <div class="product-card-sample">
+            <img src="images/tote bag.webp" alt="sample" />
+            <div class="tag">Best Seller</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section products">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div id="products-grid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About This Project</h2>
+        <p>This is a small demo e-commerce frontend built with HTML, CSS and vanilla JavaScript. It shows product listing, add-to-cart, quantity updates, and storage in localStorage so cart stays between page reloads.</p>
+        <ul class="bullets">
+          <li>Responsive product grid</li>
+          <li>Cart with item count & subtotal</li>
+          <li>Persist cart in localStorage</li>
+          <li>Simple checkout mock (no payment)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <form id="contact-form" class="contact-form">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <textarea id="message" placeholder="Message" rows="4" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal" aria-hidden="true">
+    <div class="cart-panel">
+      <button id="close-cart" class="close">✕</button>
+      <h3>Your Cart</h3>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-summary">
+        <div>Subtotal: <strong id="cart-subtotal">₹0</strong></div>
+        <div class="cart-actions">
+          <button id="clear-cart" class="btn outline">Clear</button>
+          <button id="checkout" class="btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> KomalShop — Demo project. Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
